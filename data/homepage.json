@@ -272,7 +272,7 @@
       "subtitle": "GPS walking and gate testing",
       "description": "Tap TO, choose a destination on the map and tap Start walk. Choose Road to field to replay the sample gate.",
       "launch_label": "Open SatNav",
-      "operative_release_id": "202611281640",
+      "operative_release_id": "202611281725",
       "releases": [
         {
           "id": "20261124-scope",
@@ -329,6 +329,14 @@
           "published_at": "2026-11-28T16:48:21Z",
           "status": "available",
           "source_ref": "https://github.com/Ventusltd/gridatlas/commit/9d855697c18b00d1f5314476dc6e4814467992c8"
+        },
+        {
+          "id": "202611281725",
+          "label": "Local entrance jobs and field walk evidence",
+          "url": "https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281725/",
+          "published_at": "2026-11-28T17:32:56Z",
+          "status": "available",
+          "source_ref": "https://github.com/Ventusltd/gridatlas/commit/9706c43564cfc998f96e7be88b194a82fd84c292"
         }
       ]
     },
@@ -1794,6 +1802,13 @@
       "to_release_id": "202611281640",
       "reason": "Use the normal Walking route control for supported council footpaths and keep the regional example in automated tests.",
       "promoted_at": "2026-11-28T16:48:21Z"
+    },
+    {
+      "entity_id": "satnav-concept",
+      "from_release_id": "202611281640",
+      "to_release_id": "202611281725",
+      "reason": "Open local entrance jobs and record road-to-field guidance on the handset.",
+      "promoted_at": "2026-11-28T17:32:56Z"
     }
   ]
 }
