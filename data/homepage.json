@@ -269,10 +269,10 @@
     {
       "id": "satnav-concept",
       "title": "SatNav",
-      "subtitle": "Field navigation preview",
-      "description": "Tap TO, choose a destination on the map and tap Start walk to see the live distance and bearing.",
+      "subtitle": "GPS walking and gate testing",
+      "description": "Tap TO, choose a destination on the map and tap Start walk. Choose Road to field to replay the sample gate.",
       "launch_label": "Open SatNav",
-      "operative_release_id": "202611281345",
+      "operative_release_id": "202611281550",
       "releases": [
         {
           "id": "20261124-scope",
@@ -313,6 +313,14 @@
           "published_at": "2026-11-28T13:43:56Z",
           "status": "available",
           "source_ref": "https://github.com/Ventusltd/gridatlas/commit/da5917738eadf8cc60568fe7197b6fb91c8cc3fb"
+        },
+        {
+          "id": "202611281550",
+          "label": "Road-to-field gate pilot",
+          "url": "https://ventusltd.github.io/gridatlas/atlas/v/satnav-road-to-field-202611281550/",
+          "published_at": "2026-11-28T16:23:13Z",
+          "status": "available",
+          "source_ref": "https://github.com/Ventusltd/gridatlas/commit/ce7b25f746b58406fcc5cb0e5e5b96d9442b9a1a"
         }
       ]
     },
@@ -1764,6 +1772,13 @@
       "to_release_id": "202611281345",
       "reason": "Select the latest published field map and retain its earlier versions.",
       "promoted_at": "2026-11-28T13:44:45Z"
+    },
+    {
+      "entity_id": "satnav-concept",
+      "from_release_id": "202611281345",
+      "to_release_id": "202611281550",
+      "reason": "Publish the tested road-to-field gate pilot on the public SatNav map for iPhone testing.",
+      "promoted_at": "2026-11-28T16:23:13Z"
     }
   ]
 }
