@@ -182,7 +182,7 @@
       "subtitle": "Explore the electricity network",
       "description": "Explore nearby grid and energy assets, search 5,800 mapped substations, and draw clearly labelled learning journeys with session-only proposed connection concepts.",
       "launch_label": "Open GridAtlas",
-      "operative_release_id": "202611180026",
+      "operative_release_id": "202612021205",
       "releases": [
         {
           "id": "202609241334",
@@ -262,6 +262,46 @@
           "status": "available",
           "source_ref": "https://github.com/Ventusltd/gridatlas/commit/9db8a027a6d15256d4be501707c36d1934c6e2ef",
           "archive_url": "https://ventusltd.github.io/gridatlas/atlas/v/202611180026/",
+          "archive_kind": "app"
+        },
+        {
+          "id": "202611222343",
+          "label": "V9.197 - previous live version",
+          "url": "https://ventusltd.github.io/gridatlas/atlas/v/202611222343/",
+          "published_at": null,
+          "status": "available",
+          "source_ref": "https://github.com/Ventusltd/gridatlas/blob/bbc8f049cbe3f406ef8e85960d829dbb5187aeb0/atlas/current.json",
+          "archive_url": "https://ventusltd.github.io/gridatlas/atlas/v/202611222343/",
+          "archive_kind": "app"
+        },
+        {
+          "id": "202612020205",
+          "label": "V9.202 - 2 December 2026 (owner-test)",
+          "url": "https://ventusltd.github.io/gridatlas/atlas/v/202612020205/",
+          "published_at": null,
+          "status": "available",
+          "source_ref": "https://github.com/Ventusltd/gridatlas/commit/10bda3b7916f3eb1a37219e8ac13b3b3631ae0af",
+          "archive_url": "https://ventusltd.github.io/gridatlas/atlas/v/202612020205/",
+          "archive_kind": "app"
+        },
+        {
+          "id": "202612020930",
+          "label": "V9.203 - 2 December 2026 (experimental)",
+          "url": "https://ventusltd.github.io/gridatlas/atlas/v/202612020930/",
+          "published_at": null,
+          "status": "available",
+          "source_ref": "https://github.com/Ventusltd/gridatlas/commit/bbc8f049cbe3f406ef8e85960d829dbb5187aeb0",
+          "archive_url": "https://ventusltd.github.io/gridatlas/atlas/v/202612020930/",
+          "archive_kind": "app"
+        },
+        {
+          "id": "202612021205",
+          "label": "V9.204 - 2 December 2026 (owner-test)",
+          "url": "https://ventusltd.github.io/gridatlas/atlas/v/202612021205/",
+          "published_at": "2026-12-02T12:18:48Z",
+          "status": "available",
+          "source_ref": "https://github.com/Ventusltd/gridatlas/commit/a5a3bf549e752a751d44066c2a1a11852b0a14fb",
+          "archive_url": "https://ventusltd.github.io/gridatlas/atlas/v/202612021205/",
           "archive_kind": "app"
         }
       ]
@@ -1824,6 +1864,13 @@
       "to_release_id": "202611281800",
       "reason": "Keep gate examples out of local walks and show the distance to the selected destination.",
       "promoted_at": "2026-11-28T18:04:20Z"
+    },
+    {
+      "entity_id": "gridatlas",
+      "from_release_id": "202611180026",
+      "to_release_id": "202612021205",
+      "reason": "Owner requested homepage launch of deployed V9.204 numbered owner-test snapshot; preserve V9.197 production fallback. Browser and physical handset acceptance remain outstanding.",
+      "promoted_at": "2026-12-02T12:19:00Z"
     }
   ]
 }
