@@ -1294,6 +1294,24 @@
           "source_ref": "https://github.com/Ventusltd/vedic-/tree/501bdee9f49672b3b8d6c1ce5f25dfd19a293809"
         }
       ]
+    },
+    {
+      "id": "roadmap-to-2050",
+      "title": "Roadmap to 2050",
+      "subtitle": "The open energy application ecosystem, 2026–2050",
+      "description": "Read the 24-year vision, original concept graphic and development horizons. PipelineNews sits within Contracts and Commercial Intelligence in the long-term architecture. Open research and education; not intended for commercial use at present.",
+      "launch_label": "Read the Roadmap to 2050",
+      "operative_release_id": "20261203-vision",
+      "releases": [
+        {
+          "id": "20261203-vision",
+          "label": "3 December 2026 · Vision",
+          "url": "https://globalgrid2050.com/roadmap-to-2050/",
+          "published_at": "2026-12-03",
+          "status": "available",
+          "source_ref": "https://github.com/Ventusltd/globalgrid2050/tree/66a30942247c6373b92651b092009f25436e493a/roadmap-to-2050"
+        }
+      ]
     }
   ],
   "view": {
@@ -1344,6 +1362,10 @@
       },
       {
         "entity_id": "satnav-concept",
+        "open": true
+      },
+      {
+        "entity_id": "roadmap-to-2050",
         "open": true
       }
     ],
