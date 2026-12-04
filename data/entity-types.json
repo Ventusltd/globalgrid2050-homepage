@@ -298,6 +298,17 @@
         "site visitors"
       ],
       "roles": []
+    },
+    "roadmap-to-2050": {
+      "type": "reference",
+      "purpose": "Explain the long-term open energy research and education platform and its intended application architecture, without implying deployed engineering or commercial capabilities.",
+      "audience": [
+        "energy industry",
+        "learners",
+        "researchers",
+        "developers"
+      ],
+      "roles": []
     }
   }
 }
