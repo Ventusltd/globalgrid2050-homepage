@@ -182,7 +182,7 @@
       "subtitle": "Explore the electricity network",
       "description": "Explore nearby grid and energy assets, search 5,800 mapped substations, and draw clearly labelled learning journeys with session-only proposed connection concepts.",
       "launch_label": "Open GridAtlas",
-      "operative_release_id": "202612021205",
+      "operative_release_id": "202612040127",
       "releases": [
         {
           "id": "202609241334",
@@ -302,6 +302,16 @@
           "status": "available",
           "source_ref": "https://github.com/Ventusltd/gridatlas/commit/a5a3bf549e752a751d44066c2a1a11852b0a14fb",
           "archive_url": "https://ventusltd.github.io/gridatlas/atlas/v/202612021205/",
+          "archive_kind": "app"
+        },
+        {
+          "id": "202612040127",
+          "label": "V9.216 - 4 December 2026 (experimental; navigation unverified)",
+          "url": "https://ventusltd.github.io/gridatlas/atlas/v/202612040127/",
+          "published_at": "2026-12-04",
+          "status": "available",
+          "source_ref": "https://github.com/Ventusltd/gridatlas/commit/f944f8dcbc09cd09c0895f0126682ec241cd576f",
+          "archive_url": "https://ventusltd.github.io/gridatlas/atlas/v/202612040127/",
           "archive_kind": "app"
         }
       ]
@@ -1871,6 +1881,13 @@
       "to_release_id": "202612021205",
       "reason": "Owner requested homepage launch of deployed V9.204 numbered owner-test snapshot; preserve V9.197 production fallback. Browser and physical handset acceptance remain outstanding.",
       "promoted_at": "2026-12-02T12:19:00Z"
+    },
+    {
+      "entity_id": "gridatlas",
+      "from_release_id": "202612021205",
+      "to_release_id": "202612040127",
+      "reason": "Course of Time explicitly requests actual homepage publication of frozen V9.216. Experimental release; Chromium and WebKit navigation acceptance failed. V9.204 and V9.197 retained; production composition unchanged.",
+      "promoted_at": "2026-12-04T02:40:00Z"
     }
   ]
 }
