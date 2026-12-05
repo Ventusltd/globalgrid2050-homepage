@@ -87,10 +87,11 @@
     },
     "solar-design-studio": {
       "type": "application",
-      "purpose": "Explore solar and storage modelling through maps, electrical layouts and project economics.",
+      "purpose": "Fly to grid assets and places (UKPN secondary substations, 400-66 kV lines, 33 kV and above substations, REPD sites, postcodes, coordinates) in map or satellite view, and see a substation in 3D; earlier solar design tools retained.",
       "audience": [
-        "solar designers",
-        "project developers"
+        "network researchers",
+        "project developers",
+        "solar designers"
       ],
       "roles": []
     },

@@ -40,6 +40,10 @@ class GridExplorerEntryTests(unittest.TestCase):
             self.assertIn(f'href="{url}"', nest)
         self.assertIn('<strong>Grid Explorer</strong>', h)
         self.assertEqual(h.count('id="drone-view"'), 1)
+        roots = [i["entity_id"] for i in d["view"]["items"]]
+        self.assertEqual(len(roots), 13)
+        self.assertFalse([r for r in roots if "solar" in by[r]["title"].lower()], "no separate solar section")
+        self.assertIn("network researchers", m["records"][ID]["audience"])
 
 
 if __name__ == "__main__":
