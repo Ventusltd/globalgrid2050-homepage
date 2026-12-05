@@ -298,6 +298,20 @@
         "site visitors"
       ],
       "roles": []
+    },
+    "explore-code": {
+      "type": "catalogue",
+      "purpose": "A navigation starting point for people and AI agents: the estate's unique code sorted into keyed sections with plain-English summaries, a dictionary of defined functions and pinned links to the source.",
+      "audience": [
+        "developers",
+        "AI agents",
+        "learners",
+        "researchers"
+      ],
+      "roles": [
+        "code-navigation",
+        "knowledge-discovery"
+      ]
     }
   }
 }

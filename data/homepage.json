@@ -1304,6 +1304,24 @@
           "source_ref": "https://github.com/Ventusltd/vedic-/tree/501bdee9f49672b3b8d6c1ce5f25dfd19a293809"
         }
       ]
+    },
+    {
+      "id": "explore-code",
+      "title": "Explore Code",
+      "subtitle": "Start here: the estate's code, sorted for people and AI agents",
+      "description": "The unique code of the public repositories, in 659 sections of up to 2,000 lines. Each section lists its files with plain-English summaries and pinned links to the source at a fixed commit, with an A-Z dictionary of every function and Parquet tables for DuckDB.",
+      "launch_label": "Open Explore Code",
+      "operative_release_id": "20261205",
+      "releases": [
+        {
+          "id": "20261205",
+          "label": "5 December 2026 (659 sections, 1,201,305 lines)",
+          "url": "https://ventusltd.github.io/kuiper-belt/explore-code/",
+          "published_at": "2026-12-05T00:04:25Z",
+          "status": "available",
+          "source_ref": "https://github.com/Ventusltd/kuiper-belt/commit/2bc002f1e6de7c9a9543f404c2bb7bf482ca84e8"
+        }
+      ]
     }
   ],
   "view": {
@@ -1355,6 +1373,10 @@
       {
         "entity_id": "satnav-concept",
         "open": true
+      },
+      {
+        "entity_id": "explore-code",
+        "open": false
       }
     ],
     "archive_url": "https://globalgrid2050.com/historical_builds.html"
