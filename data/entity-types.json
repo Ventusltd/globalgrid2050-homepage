@@ -312,6 +312,38 @@
         "code-navigation",
         "knowledge-discovery"
       ]
+    },
+    "kuiper-universes": {
+      "type": "catalogue",
+      "purpose": "A navigation starting point that draws each public repository as its own Kuiper universe, with one page per repository.",
+      "audience": [
+        "developers",
+        "AI agents",
+        "learners"
+      ],
+      "roles": [
+        "code-navigation"
+      ]
+    },
+    "drone-view": {
+      "type": "application",
+      "purpose": "Explore mapped grid assets from the air over map or satellite imagery, without calculating connection feasibility.",
+      "audience": [
+        "grid researchers",
+        "project developers",
+        "learners"
+      ],
+      "roles": []
+    },
+    "grid-explorer-see-through": {
+      "type": "application",
+      "purpose": "Explore mapped substation records through illustrative 3D models that distinguish mapped features from estimated equipment, supporting questions about connection options without calculating their probability or feasibility.",
+      "audience": [
+        "grid researchers",
+        "developers",
+        "learners"
+      ],
+      "roles": []
     }
   }
 }
