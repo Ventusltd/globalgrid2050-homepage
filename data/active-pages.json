@@ -2,7 +2,7 @@
   "schema_version": 1,
   "items": [
     {
-      "label": "Solar Design Studio",
+      "label": "Grid Explorer",
       "url": "https://globalgrid2050.com/solar-bess-topology-v7/gis-sld-financial-sandbox/index.html",
       "repository": "Ventusltd/globalgrid2050",
       "activity_count": 100,

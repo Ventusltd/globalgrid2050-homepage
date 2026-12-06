@@ -979,7 +979,7 @@
     {
       "id": "electrical-scene-explorer",
       "title": "Electrical Scene Explorer",
-      "subtitle": "Solar Design Studio drawing prototype",
+      "subtitle": "Grid Explorer drawing prototype",
       "description": "Explore an illustrative electrical scene in 3D, inspect array geometry and follow modelled cable routes. Prototype, not a surveyed site or approved engineering design.",
       "launch_label": "Open drawing prototype",
       "operative_release_id": "world-202609262041",
