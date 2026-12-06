@@ -23,7 +23,7 @@ class GridExplorerLabelTests(unittest.TestCase):
             for key in ("title", "subtitle", "launch_label", "description"):
                 self.assertNotIn("Solar Design Studio", entity.get(key, ""), (entity["id"], key))
         roots = [i["entity_id"] for i in d["view"]["items"]]
-        self.assertEqual(len(roots), 13)
+        self.assertEqual(len(roots), 14)
         self.assertFalse([r for r in roots if "solar" in by[r]["title"].lower()], "no separate solar section")
 
     def test_fallback_html(self):

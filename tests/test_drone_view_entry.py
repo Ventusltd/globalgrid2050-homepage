@@ -1,0 +1,43 @@
+"""Drone View (Pilot) is its own homepage section, 14 (owner request,
+6 Dec 2026 11:07 Europe/London). The entity ID is kept; it moved from under
+Grid Explorer (01), which keeps a short pointer. The earlier release is kept."""
+import json
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ID = "drone-view"
+URL = "https://code.globalgrid2050.com/explore-code/pilot/"
+
+
+class DroneViewEntryTests(unittest.TestCase):
+    def test_drone_view_section(self):
+        d = json.loads((ROOT / "data/homepage.json").read_text(encoding="utf-8"))
+        m = json.loads((ROOT / "data/entity-types.json").read_text(encoding="utf-8"))
+        h = (ROOT / "index.html").read_text(encoding="utf-8")
+        by = {e["id"]: e for e in d["entities"]}
+        e = by[ID]
+        self.assertNotIn("parent_id", e)
+        self.assertEqual(e["title"], "Drone View")
+        self.assertEqual(d["view"]["items"][13], {"entity_id": ID, "open": False})
+        self.assertEqual(d["view"]["items"][12]["entity_id"], "explore-code")
+        self.assertEqual(len(d["view"]["items"]), 14)
+        rel = {r["id"]: r for r in e["releases"]}
+        self.assertEqual(e["operative_release_id"], "20261206-pilot")
+        self.assertEqual(rel["20261206-pilot"]["url"], URL)
+        self.assertEqual(rel["20261206-pilot"]["status"], "available")
+        self.assertRegex(rel["20261206-pilot"]["source_ref"], r"^https://github\.com/Ventusltd/cosmic/commit/[0-9a-f]{40}$")
+        self.assertIn("20261205-drone-view", rel, "earlier release retained")
+        self.assertEqual(d["promotions"][-1]["to_release_id"], "20261206-pilot")
+        self.assertEqual(m["records"][ID]["type"], "application")
+        self.assertEqual(h.count('<details id="drone-view">'), 1)
+        self.assertIn('<span class="number">14</span><span class="title">Drone View<small>', h)
+        self.assertIn(f'href="{URL}">Open Drone View', h)
+        self.assertLess(h.index('id="explore-code"'), h.index('id="drone-view"'))
+        self.assertLess(h.index('id="drone-view"'), h.index('id="catalogueArchive"'))
+        for word in ("lightning", "REPD", "substations"):
+            self.assertIn(word, e["description"])
+
+
+if __name__ == "__main__":
+    unittest.main()
