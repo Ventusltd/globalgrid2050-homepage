@@ -28,7 +28,7 @@ class DroneViewEntryTests(unittest.TestCase):
         self.assertEqual(rel["20261206-pilot"]["status"], "available")
         self.assertRegex(rel["20261206-pilot"]["source_ref"], r"^https://github\.com/Ventusltd/cosmic/commit/[0-9a-f]{40}$")
         self.assertIn("20261205-drone-view", rel, "earlier release retained")
-        self.assertEqual(d["promotions"][-1]["to_release_id"], "20261206-pilot")
+        self.assertEqual([p for p in d["promotions"] if p["entity_id"] == ID][-1]["to_release_id"], "20261206-pilot")
         self.assertEqual(m["records"][ID]["type"], "application")
         self.assertEqual(h.count('<details id="drone-view">'), 1)
         self.assertIn('<span class="number">14</span><span class="title">Drone View<small>', h)
