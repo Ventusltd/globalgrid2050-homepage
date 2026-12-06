@@ -1370,9 +1370,9 @@
       "id": "drone-view",
       "title": "Drone View",
       "subtitle": "Fly over real UK terrain and the grid",
-      "description": "Fly over real UK terrain and the grid: substations, lines, REPD sites and lightning screening, built for phones first. Illustrative, not a connection study.",
+      "description": "Fly over real UK terrain and the grid: substations, lines, REPD sites and lightning screening, built for phones first. Illustrative, not a connection study. For everyone, from a child explorer to a power systems engineer: geospatial animation of the grid and navigation; an illustrative public-data model, not live, not for engineering studies.",
       "launch_label": "Open Drone View",
-      "operative_release_id": "20261206-pilot",
+      "operative_release_id": "20261206-drone-view-4",
       "releases": [
         {
           "id": "20261205-drone-view",
@@ -1389,6 +1389,14 @@
           "published_at": "2026-12-06T02:40:46Z",
           "status": "available",
           "source_ref": "https://github.com/Ventusltd/cosmic/commit/51bebf892d63a617408bc5e25b270b9f893e9c03"
+        },
+        {
+          "id": "20261206-drone-view-4",
+          "label": "6 December 2026: Drone View 4 (design freeze; 132 kV at every height)",
+          "url": "https://code.globalgrid2050.com/explore-code/pilot/",
+          "published_at": "2026-12-06T23:41:10Z",
+          "status": "available",
+          "source_ref": "https://github.com/Ventusltd/cosmic/commit/d2988c074571d1fdd0c6495297a29c05c4195ed5"
         }
       ]
     },
@@ -2030,6 +2038,13 @@
       "to_release_id": "ets-202612062324",
       "reason": "Owner report 6 Dec 2026: pylons missing. 202612062324 is 202609282123 with GridAtlas data read from gridatlas.globalgrid2050.com (the old address now 301-redirects, which Safari refuses) and load errors shown; headless 390x844 check passed; site PR #254 merged f8b040f.",
       "promoted_at": "2026-12-06T23:33:38Z"
+    },
+    {
+      "entity_id": "drone-view",
+      "from_release_id": "20261206-pilot",
+      "to_release_id": "20261206-drone-view-4",
+      "reason": "Owner request 6 December 2026 21:01 (design freeze, 'ship a version to homepage ie the next version number'): Drone View 4, served at https://code.globalgrid2050.com/explore-code/pilot/ by cosmic d2988c0 (train 4 ac0be44 plus train 4b, 132 kV at every height; explore-code run 47715907708, read back live 23:42Z). The 5 and 6 December releases are retained. Homepage pointer only; no engineering acceptance implied.",
+      "promoted_at": "2026-12-06T23:42:43Z"
     }
   ]
 }
