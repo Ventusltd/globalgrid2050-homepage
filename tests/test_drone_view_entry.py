@@ -29,6 +29,12 @@ class DroneViewEntryTests(unittest.TestCase):
         self.assertRegex(rel["20261207-drone-view-5"]["source_ref"], r"^https://github\.com/Ventusltd/cosmic/commit/[0-9a-f]{40}$")
         self.assertIn("20261206-drone-view-4", rel, "Drone View 4 retained")
         self.assertEqual(rel["20261206-drone-view-4"]["url"], URL)
+        # each sealed Drone View generation keeps its own immutable address (GV1 seal, IG6 generations); the section's
+        # launch link stays the live route, which the pointer pilot-live.json decides
+        self.assertEqual(rel["20261206-drone-view-4"]["archive_url"], "https://code.globalgrid2050.com/explore-code/pilot-202612070045-05bac4e/")
+        self.assertEqual(rel["20261206-drone-view-4"]["archive_kind"], "app")
+        self.assertEqual(rel["20261207-drone-view-5"]["archive_url"], "https://code.globalgrid2050.com/explore-code/pilot-202612070246-a6ce9a7/")
+        self.assertEqual(rel["20261207-drone-view-5"]["archive_kind"], "app")
         self.assertEqual(rel["20261206-drone-view-4"]["status"], "available")
         self.assertRegex(rel["20261206-drone-view-4"]["source_ref"], r"^https://github\.com/Ventusltd/cosmic/commit/[0-9a-f]{40}$")
         self.assertIn("from a child explorer to a power systems engineer", e["description"])
