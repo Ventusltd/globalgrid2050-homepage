@@ -1372,7 +1372,7 @@
       "subtitle": "Fly over real UK terrain and the grid",
       "description": "Fly over real UK terrain and the grid: substations, lines, REPD sites and lightning screening, built for phones first. Illustrative, not a connection study. For everyone, from a child explorer to a power systems engineer: geospatial animation of the grid and navigation; an illustrative public-data model, not live, not for engineering studies.",
       "launch_label": "Open Drone View",
-      "operative_release_id": "20261206-drone-view-4",
+      "operative_release_id": "20261207-drone-view-5",
       "releases": [
         {
           "id": "20261205-drone-view",
@@ -1397,6 +1397,14 @@
           "published_at": "2026-12-06T23:41:10Z",
           "status": "available",
           "source_ref": "https://github.com/Ventusltd/cosmic/commit/d2988c074571d1fdd0c6495297a29c05c4195ed5"
+        },
+        {
+          "id": "20261207-drone-view-5",
+          "label": "7 December 2026: Drone View 5 (pylons at estimated positions with a Pylons switch; LiDAR relief at Cleve Hill; Walk here)",
+          "url": "https://code.globalgrid2050.com/explore-code/pilot/",
+          "published_at": "2026-12-07T03:13:57Z",
+          "status": "available",
+          "source_ref": "https://github.com/Ventusltd/cosmic/commit/5e6c11ab6e9eb74230eeb6dad94a798a17a792f5"
         }
       ]
     },
@@ -2045,6 +2053,13 @@
       "to_release_id": "20261206-drone-view-4",
       "reason": "Owner request 6 December 2026 21:01 (design freeze, 'ship a version to homepage ie the next version number'): Drone View 4, served at https://code.globalgrid2050.com/explore-code/pilot/ by cosmic d2988c0 (train 4 ac0be44 plus train 4b, 132 kV at every height; explore-code run 47715907708, read back live 23:42Z). The 5 and 6 December releases are retained. Homepage pointer only; no engineering acceptance implied.",
       "promoted_at": "2026-12-06T23:42:43Z"
+    },
+    {
+      "entity_id": "drone-view",
+      "from_release_id": "20261206-drone-view-4",
+      "to_release_id": "20261207-drone-view-5",
+      "reason": "Owner addendum 60 (a designed frozen version published by 04:00Z, 7 December 2026): Drone View 5, served at https://code.globalgrid2050.com/explore-code/pilot/ as generation 202612070246-a6ce9a7 (its Drone View tree is cosmic 9f1d886), made live by the pointer commit 5e6c11a (explore-code run 47740773785, deploy 03:13:57Z, read back from the run log) after the coordinator's four green conditions and pointer ruling (preview check passed in Chromium and WebKit at 390x844; real-satellite sheet 12 of 12 cells in both engines). Pylons at estimated positions are an added layer with a Pylons switch in GRID; pylons on an iPhone are not yet proven. Drone View 4 stays published at https://code.globalgrid2050.com/explore-code/pilot-202612070045-05bac4e/ and is the rollback target. The 5 and 6 December releases are retained. Homepage pointer only; no engineering acceptance implied.",
+      "promoted_at": "2026-12-07T03:18:37Z"
     }
   ]
 }
