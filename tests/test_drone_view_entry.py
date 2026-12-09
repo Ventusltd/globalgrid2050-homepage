@@ -21,7 +21,8 @@ class DroneViewEntryTests(unittest.TestCase):
         self.assertEqual(e["title"], "Drone View")
         self.assertEqual(d["view"]["items"][13], {"entity_id": ID, "open": False})
         self.assertEqual(d["view"]["items"][12]["entity_id"], "explore-code")
-        self.assertEqual(len(d["view"]["items"]), 14)
+        self.assertEqual(len(d["view"]["items"]), 15)
+        self.assertEqual(d["view"]["items"][14], {"entity_id": "grid-constraints", "open": False})
         rel = {r["id"]: r for r in e["releases"]}
         self.assertEqual(e["operative_release_id"], "20261207-drone-view-5")
         self.assertEqual(rel["20261207-drone-view-5"]["url"], URL)
