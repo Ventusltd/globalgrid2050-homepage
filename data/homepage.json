@@ -1430,6 +1430,24 @@
           "source_ref": "https://github.com/Ventusltd/kuiper-belt/commit/7110022668eb4f8bd8d4dcfce87fd3c2fb315bfd"
         }
       ]
+    },
+    {
+      "id": "grid-constraints",
+      "title": "Grid Constraints",
+      "subtitle": "UKPN constraint history and meter readings",
+      "description": "Explore UK Power Networks historical constraint-breach records, voltage breakdowns and a dated meter snapshot. Coverage is UKPN only; records are not unique events or proof of available connection capacity.",
+      "launch_label": "Open Grid Constraints",
+      "operative_release_id": "20261209-v1",
+      "releases": [
+        {
+          "id": "20261209-v1",
+          "label": "9 December 2026 - V1",
+          "url": "https://ventusltd.github.io/grid-constraints/",
+          "published_at": "2026-12-09T15:36:31Z",
+          "status": "available",
+          "source_ref": "https://github.com/Ventusltd/grid-constraints/commit/773ba0e75ebf269c39ad47e4f5eaeb1b2f2bdb0d"
+        }
+      ]
     }
   ],
   "view": {
@@ -1488,6 +1506,10 @@
       },
       {
         "entity_id": "drone-view",
+        "open": false
+      },
+      {
+        "entity_id": "grid-constraints",
         "open": false
       }
     ],
