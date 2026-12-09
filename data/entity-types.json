@@ -345,6 +345,16 @@
         "learners"
       ],
       "roles": []
+    },
+    "grid-constraints": {
+      "type": "application",
+      "purpose": "Explore published UKPN constraint-breach record counts and dated meter observations; no inferred available capacity.",
+      "audience": [
+        "network researchers",
+        "project developers",
+        "learners"
+      ],
+      "roles": []
     }
   }
 }
