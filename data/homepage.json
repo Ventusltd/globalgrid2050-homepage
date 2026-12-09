@@ -1443,9 +1443,9 @@
           "id": "20261209-v1",
           "label": "9 December 2026 - V1",
           "url": "https://ventusltd.github.io/grid-constraints/",
-          "published_at": null,
+          "published_at": "2026-12-09T15:36:31Z",
           "status": "available",
-          "source_ref": "https://github.com/Ventusltd/grid-constraints/commit/fa7d94b6cafc501a4adcb0862ac4dfeaef88ea3d"
+          "source_ref": "https://github.com/Ventusltd/grid-constraints/commit/773ba0e75ebf269c39ad47e4f5eaeb1b2f2bdb0d"
         }
       ]
     }
